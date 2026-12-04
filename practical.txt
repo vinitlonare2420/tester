@@ -1,0 +1,305 @@
+MY WEBSITE - COMPLETE TAILWIND CSS PRACTICAL
+==============================================
+
+FOLDER STRUCTURE
+----------------
+MyWebsite/
+  index.html
+  script.js
+  tailwind.min.css
+  images/
+    hero.jpg
+    image1.jpg
+    image2.jpg
+    image3.jpg
+
+Use your local Tailwind CSS v2.2.16 file. Do not use a CDN.
+Put your own images in the images folder using the filenames above.
+
+
+FILE 1: index.html
+------------------
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Website</title>
+    <link rel="stylesheet" href="tailwind.min.css">
+</head>
+
+<body class="bg-gray-100">
+
+    <!-- NAVBAR -->
+    <nav class="bg-gray-900 text-white px-6 py-4">
+        <div class="max-w-6xl mx-auto flex justify-between items-center">
+            <h1 class="text-2xl font-bold">
+                MyWebsite<span class="text-blue-400">.</span>
+            </h1>
+
+            <div class="flex items-center gap-4">
+                <a href="#home" class="hover:text-blue-400">Home</a>
+                <a href="#cards" class="hover:text-blue-400">Services</a>
+                <a href="#form" class="hover:text-blue-400">Register</a>
+                <a href="#contact" class="hover:text-blue-400">Contact</a>
+                <a href="#form" class="bg-blue-600 px-4 py-2 rounded-lg hover:bg-blue-700">
+                    Get Started
+                </a>
+            </div>
+        </div>
+    </nav>
+
+
+    <!-- HERO SECTION -->
+    <section id="home" class="bg-blue-50 px-6 py-16">
+        <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-10 items-center">
+
+            <div>
+                <p class="text-blue-600 font-bold uppercase mb-3">
+                    Welcome to our platform
+                </p>
+
+                <h1 class="text-4xl font-bold text-gray-900 mb-5">
+                    Explore Something
+                    <span class="text-blue-600">Amazing.</span>
+                </h1>
+
+                <p class="text-gray-600 mb-6">
+                    Discover our services and find the perfect solution
+                    for your needs.
+                </p>
+
+                <a href="#cards"
+                   class="inline-block bg-blue-600 text-white px-6 py-3 rounded-lg hover:bg-blue-700">
+                    Explore Services
+                </a>
+            </div>
+
+            <div>
+                <img src="images/hero.jpg"
+                     alt="Hero Image"
+                     class="w-full h-72 object-cover rounded-2xl shadow-lg">
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- CARDS SECTION -->
+    <section id="cards" class="max-w-6xl mx-auto px-6 py-16">
+
+        <div class="text-center mb-10">
+            <p class="text-blue-600 font-bold">WHAT WE OFFER</p>
+            <h2 class="text-3xl font-bold text-gray-900 mt-2">
+                Explore Our Services
+            </h2>
+            <p class="text-gray-500 mt-3">
+                Choose from our popular services.
+            </p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+
+            <!-- CARD 1 -->
+            <div class="bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-xl">
+                <img src="images/image1.jpg"
+                     class="w-full h-48 object-cover"
+                     alt="Service One">
+
+                <div class="p-5">
+                    <h3 class="text-xl font-bold text-gray-900">Service One</h3>
+                    <p class="text-gray-600 my-3">
+                        Discover our first amazing service.
+                    </p>
+                    <button class="bg-blue-600 text-white px-5 py-2 rounded-lg hover:bg-blue-700">
+                        Learn More
+                    </button>
+                </div>
+            </div>
+
+            <!-- CARD 2 -->
+            <div class="bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-xl">
+                <img src="images/image2.jpg"
+                     class="w-full h-48 object-cover"
+                     alt="Service Two">
+
+                <div class="p-5">
+                    <h3 class="text-xl font-bold text-gray-900">Service Two</h3>
+                    <p class="text-gray-600 my-3">
+                        Explore our second amazing service.
+                    </p>
+                    <button class="bg-blue-600 text-white px-5 py-2 rounded-lg hover:bg-blue-700">
+                        Learn More
+                    </button>
+                </div>
+            </div>
+
+            <!-- CARD 3 -->
+            <div class="bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-xl">
+                <img src="images/image3.jpg"
+                     class="w-full h-48 object-cover"
+                     alt="Service Three">
+
+                <div class="p-5">
+                    <h3 class="text-xl font-bold text-gray-900">Service Three</h3>
+                    <p class="text-gray-600 my-3">
+                        Experience our third amazing service.
+                    </p>
+                    <button class="bg-blue-600 text-white px-5 py-2 rounded-lg hover:bg-blue-700">
+                        Learn More
+                    </button>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- REGISTRATION FORM -->
+    <section id="form" class="px-6 py-16 bg-blue-50">
+        <div class="max-w-xl mx-auto bg-white rounded-2xl shadow-lg p-8">
+
+            <div class="text-center mb-8">
+                <p class="text-blue-600 font-bold">JOIN US TODAY</p>
+                <h2 class="text-3xl font-bold text-gray-900 mt-2">
+                    Registration Form
+                </h2>
+                <p class="text-gray-500 mt-2">
+                    Fill in your details below.
+                </p>
+            </div>
+
+            <form id="myForm">
+
+                <label class="block font-semibold mb-2">Full Name</label>
+                <input type="text"
+                       id="name"
+                       placeholder="Enter your name"
+                       class="w-full border border-gray-300 p-3 rounded-lg mb-5">
+
+                <label class="block font-semibold mb-2">Email Address</label>
+                <input type="email"
+                       id="email"
+                       placeholder="Enter your email"
+                       class="w-full border border-gray-300 p-3 rounded-lg mb-5">
+
+                <label class="block font-semibold mb-2">Phone Number</label>
+                <input type="text"
+                       id="phone"
+                       placeholder="Enter 10 digit number"
+                       class="w-full border border-gray-300 p-3 rounded-lg mb-5">
+
+                <label class="block font-semibold mb-2">Select Service</label>
+                <select id="service"
+                        class="w-full border border-gray-300 p-3 rounded-lg mb-6">
+                    <option value="">Choose a service</option>
+                    <option value="Service One">Service One</option>
+                    <option value="Service Two">Service Two</option>
+                    <option value="Service Three">Service Three</option>
+                </select>
+
+                <button type="submit"
+                        class="w-full bg-blue-600 text-white font-bold py-3 rounded-lg hover:bg-blue-700">
+                    Submit Registration
+                </button>
+
+                <p id="message" class="text-center mt-4 font-bold"></p>
+            </form>
+
+        </div>
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer id="contact" class="bg-gray-900 text-white px-6 py-10">
+        <div class="max-w-6xl mx-auto text-center">
+
+            <h2 class="text-2xl font-bold mb-3">MyWebsite.</h2>
+            <p class="text-gray-400 mb-4">
+                Making your experience better.
+            </p>
+
+            <p>Email: example@gmail.com</p>
+            <p>Phone: 9876543210</p>
+
+            <div class="border-t border-gray-700 mt-6 pt-5">
+                <p class="text-gray-400">
+                    Copyright 2026 MyWebsite. All Rights Reserved.
+                </p>
+            </div>
+
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
+
+FILE 2: script.js
+-----------------
+document.getElementById("myForm").addEventListener("submit", function(event) {
+
+    event.preventDefault();
+
+    // Get values
+    let name = document.getElementById("name").value.trim();
+    let email = document.getElementById("email").value.trim();
+    let phone = document.getElementById("phone").value.trim();
+    let service = document.getElementById("service").value;
+
+    let message = document.getElementById("message");
+
+    // Name validation
+    if (name === "") {
+        message.innerHTML = "Please enter your name";
+        message.style.color = "red";
+        return;
+    }
+
+    // Email validation
+    let emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+    if (!emailPattern.test(email)) {
+        message.innerHTML = "Please enter a valid email";
+        message.style.color = "red";
+        return;
+    }
+
+    // Phone validation
+    let phonePattern = /^[0-9]{10}$/;
+
+    if (!phonePattern.test(phone)) {
+        message.innerHTML = "Enter a valid 10 digit phone number";
+        message.style.color = "red";
+        return;
+    }
+
+    // Select validation
+    if (service === "") {
+        message.innerHTML = "Please select a service";
+        message.style.color = "red";
+        return;
+    }
+
+    // Success message
+    message.innerHTML = "Registration Successful!";
+    message.style.color = "green";
+
+    // Reset form
+    document.getElementById("myForm").reset();
+
+});
+
+
+NOTES
+-----
+1. Keep tailwind.min.css in the same folder as index.html.
+2. Add your own four images to the images folder using the exact filenames shown.
+3. Open index.html in a browser to test the page.
+4. The form validates fields in the browser only. It does not save or send registrations to a database.
+5. The layout uses responsive Tailwind classes:
+   - grid-cols-1: one column by default
+   - sm:grid-cols-2: two columns at 640px and above
+   - lg:grid-cols-3: three columns at 1024px and above
