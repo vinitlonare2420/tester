@@ -1,0 +1,316 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dream Travels - Tourism Agency</title>
+    <link rel = "stylesheet" , href="tailwind.css">
+</head>
+
+<body class="bg-gray-100 text-gray-800">
+
+   
+    <header class="bg-blue-600 text-white p-5 text-center">
+        <h1 class="text-3xl font-bold">Dream Travels</h1>
+        <p class="mt-2">Explore The World With Us</p>
+    </header>
+
+    
+    <nav class="bg-gray-800 text-white p-4 text-center space-x-6">
+        <a href="#home" class="hover:text-yellow-400 transition duration-300">Home</a>
+        <a href="#destinations" class="hover:text-yellow-400 transition duration-300">Destinations</a>
+        <a href="#booking" class="hover:text-yellow-400 transition duration-300">Book Tour</a>
+        <a href="#footer" class="hover:text-yellow-400 transition duration-300">Contact</a>
+    </nav>
+
+    
+    <section id="home" class="text-center p-10">
+        <h2 class="text-3xl font-bold mb-3">Welcome to Dream Travels</h2>
+        <p class="text-lg">Discover beautiful places and enjoy unforgettable journeys.</p>
+
+        <img src="o.jpg"
+             alt="Travel Destination"
+             class="w-full max-w-4xl h-64 object-cover rounded-lg mx-auto mt-5">
+    </section>
+
+   
+    <section id="destinations" class="p-8">
+
+        <h2 class="text-2xl font-bold text-center mb-6">Popular Tour Packages</h2>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+
+           
+            <div class="bg-white rounded-lg shadow p-4 hover:shadow-xl hover:-translate-y-2 transition duration-300">
+
+                <img src="D:\autorename\CS25062webd\1.jpg"
+                     class="w-full h-48 object-cover rounded">
+
+                <h3 class="text-xl font-bold mt-3">Goa</h3>
+
+                <p class="mt-2">Enjoy beautiful beaches, water sports and nightlife.</p>
+
+                <p class="font-bold text-blue-600 mt-2">₹8,999 / Person</p>
+
+                <p class="text-sm mt-1">Duration: 3 Days / 2 Nights</p>
+
+                <button onclick="selectPackage('Goa')"
+                    class="bg-blue-600 text-white p-2 mt-3 rounded w-full hover:bg-blue-800">
+                    Book Now
+                </button>
+
+            </div>
+
+           
+            <div class="bg-white rounded-lg shadow p-4 hover:shadow-xl hover:-translate-y-2 transition duration-300">
+
+                <img src="2.jpg"
+                     class="w-full h-48 object-cover rounded">
+
+                <h3 class="text-xl font-bold mt-3">Manali</h3>
+
+                <p class="mt-2">Experience mountains, snowfall and adventure activities.</p>
+
+                <p class="font-bold text-blue-600 mt-2">₹12,999 / Person</p>
+
+                <p class="text-sm mt-1">Duration: 5 Days / 4 Nights</p>
+
+                <button onclick="selectPackage('Manali')"
+                    class="bg-blue-600 text-white p-2 mt-3 rounded w-full hover:bg-blue-800">
+                    Book Now
+                </button>
+
+            </div>
+
+            
+            <div class="bg-white rounded-lg shadow p-4 hover:shadow-xl hover:-translate-y-2 transition duration-300">
+
+                <img src="d:\autorename\CS25062webd\3.jpg"
+                     class="w-full h-48 object-cover rounded">
+
+                <h3 class="text-xl font-bold mt-3">Jaipur</h3>
+
+                <p class="mt-2">Explore royal palaces, forts and traditional culture.</p>
+
+                <p class="font-bold text-blue-600 mt-2">₹9,999 / Person</p>
+
+                <p class="text-sm mt-1">Duration: 4 Days / 3 Nights</p>
+
+                <button onclick="selectPackage('Jaipur')"
+                    class="bg-blue-600 text-white p-2 mt-3 rounded w-full hover:bg-blue-800">
+                    Book Now
+                </button>
+
+            </div>
+
+            
+            <div class="bg-white rounded-lg shadow p-4 hover:shadow-xl hover:-translate-y-2 transition duration-300">
+
+                <img src="d:\autorename\CS25062webd\5.jpg"
+                     class="w-full h-48 object-cover rounded">
+
+                <h3 class="text-xl font-bold mt-3">Kerala</h3>
+
+                <p class="mt-2">Enjoy backwaters, greenery and beautiful nature.</p>
+
+                <p class="font-bold text-blue-600 mt-2">₹14,999 / Person</p>
+
+                <p class="text-sm mt-1">Duration: 5 Days / 4 Nights</p>
+
+                <button onclick="selectPackage('Kerala')"
+                    class="bg-blue-600 text-white p-2 mt-3 rounded w-full hover:bg-blue-800">
+                    Book Now
+                </button>
+
+            </div>
+
+            
+            <div class="bg-white rounded-lg shadow p-4 hover:shadow-xl hover:-translate-y-2 transition duration-300">
+
+                <img src="d:\autorename\CS25062webd\4.jpg"
+                     class="w-full h-48 object-cover rounded">
+
+                <h3 class="text-xl font-bold mt-3">Kashmir</h3>
+
+                <p class="mt-2">Discover beautiful valleys, lakes and mountains.</p>
+
+                <p class="font-bold text-blue-600 mt-2">₹16,999 / Person</p>
+
+                <p class="text-sm mt-1">Duration: 6 Days / 5 Nights</p>
+
+                <button onclick="selectPackage('Kashmir')"
+                    class="bg-blue-600 text-white p-2 mt-3 rounded w-full hover:bg-blue-800">
+                    Book Now
+                </button>
+
+            </div>
+
+           
+            <div class="bg-white rounded-lg shadow p-4 hover:shadow-xl hover:-translate-y-2 transition duration-300">
+
+                <img src="6.jpg"
+                     class="w-full h-48 object-cover rounded">
+
+                <h3 class="text-xl font-bold mt-3">Mumbai</h3>
+
+                <p class="mt-2">Explore the Gateway of India and famous city attractions.</p>
+
+                <p class="font-bold text-blue-600 mt-2">₹7,999 / Person</p>
+
+                <p class="text-sm mt-1">Duration: 3 Days / 2 Nights</p>
+
+                <button onclick="selectPackage('Mumbai')"
+                    class="bg-blue-600 text-white p-2 mt-3 rounded w-full hover:bg-blue-800">
+                    Book Now
+                </button>
+
+            </div>
+
+        </div>
+    </section>
+
+
+   
+    <section id="booking" class="bg-white p-8">
+
+        <h2 class="text-2xl font-bold text-center mb-6">Tour Booking Enquiry</h2>
+
+        <form id="bookingForm" class="max-w-xl mx-auto space-y-3">
+
+            <label class="font-semibold">Full Name</label>
+            <input type="text" id="name" placeholder="Enter Your Name"
+                required class="border p-3 w-full rounded">
+
+            <label class="font-semibold">Email</label>
+            <input type="email" id="email" placeholder="Enter Your Email"
+                required class="border p-3 w-full rounded">
+
+            <label class="font-semibold">Phone Number</label>
+            <input type="tel" id="phone" placeholder="Enter 10 Digit Number"
+                required class="border p-3 w-full rounded">
+
+            <label class="font-semibold">Select Destination</label>
+            <select id="destination" required class="border p-3 w-full rounded">
+                <option value="">Choose Destination</option>
+                <option>Goa</option>
+                <option>Manali</option>
+                <option>Jaipur</option>
+                <option>Kerala</option>
+                <option>Kashmir</option>
+                <option>Mumbai</option>
+            </select>
+
+            <label class="font-semibold">Number of Travellers</label>
+            <input type="number" id="travellers" min="1"
+                placeholder="Enter Number of Travellers"
+                required class="border p-3 w-full rounded">
+
+            <label class="font-semibold">Travel Date</label>
+            <input type="date" id="date" required
+                class="border p-3 w-full rounded">
+
+            <label class="font-semibold">Additional Message</label>
+            <textarea id="details" placeholder="Any special requirements?"
+                class="border p-3 w-full rounded h-24"></textarea>
+
+            <p id="message" class="text-center font-bold"></p>
+
+            <button type="submit"
+                class="bg-green-600 text-white p-3 rounded w-full hover:bg-green-700">
+                Submit Enquiry
+            </button>
+
+            <button type="reset"
+                class="bg-red-600 text-white p-3 rounded w-full hover:bg-red-700">
+                Reset Form
+            </button>
+
+        </form>
+    </section>
+
+
+   
+    <footer id="footer" class="bg-gray-800 text-white text-center p-6">
+
+        <h2 class="text-xl font-bold">Dream Travels</h2>
+
+        <p class="mt-2">Your trusted partner for memorable journeys.</p>
+
+        <p class="mt-2">Email: dreamtravels@gmail.com</p>
+
+        <p>Phone: +91 9876543210</p>
+
+        <p>Address: Nagpur, Maharashtra, India</p>
+
+        <hr class="my-4">
+
+        <p>&copy; 2026 Dream Travels. All Rights Reserved.</p>
+
+    </footer>
+
+
+    
+    <script>
+
+        
+        function selectPackage(place) {
+
+            document.getElementById("destination").value = place;
+
+            document.getElementById("booking").scrollIntoView({
+                behavior: "smooth"
+            });
+
+    }
+
+
+        
+        document.getElementById("bookingForm").addEventListener("submit", function(event) {
+
+            event.preventDefault();
+
+            let name = document.getElementById("name").value;
+            let phone = document.getElementById("phone").value;
+            let travellers = document.getElementById("travellers").value;
+            let date = document.getElementById("date").value;
+
+            let message = document.getElementById("message");
+
+           
+            if (!/^[0-9]{10}$/.test(phone)) {
+
+                message.textContent = "Enter valid 10 digit phone number!";
+                message.style.color = "red";
+                return;
+
+            }
+
+           
+
+            
+
+            
+            message.textContent = "Thank you " + name + "! Your enquiry has been submitted.";
+            message.style.color = "green";
+
+            alert("Tour Booking Enquiry Submitted Successfully!");
+
+            this.reset();
+
+        });
+
+
+        
+        document.getElementById("bookingForm").addEventListener("reset", function() {
+
+            document.getElementById("message").textContent = "";
+
+        });
+
+    </script>
+
+</body>
+</html>
+```
